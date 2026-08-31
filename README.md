@@ -8,7 +8,7 @@
 
 ## 🛠️ Tech Stack & Tools  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react" />
 </p>
 
 # Git Stats 📊
