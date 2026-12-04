@@ -91,9 +91,17 @@ An application concept focused on simplifying business operations through custom
 
 ## 📈 Contribution Activity
 
+## 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samantasouvik560-del&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=samantasouvik560-del&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
 </p>
+
+---
 
 ---
 
